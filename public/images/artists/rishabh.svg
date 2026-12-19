@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" fill="none">
+  <defs>
+    <radialGradient id="bgGrad" cx="50%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#26211B"/>
+      <stop offset="55%" stop-color="#141416"/>
+      <stop offset="100%" stop-color="#0A0A0B"/>
+    </radialGradient>
+    <linearGradient id="goldRim" x1="120" y1="80" x2="480" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EDE8E0" stop-opacity="0.7"/>
+      <stop offset="45%" stop-color="#C8A25E" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#8B1A1A" stop-opacity="0.35"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="32%" r="36%">
+      <stop offset="0%" stop-color="#C8A25E" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#C8A25E" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#bgGrad)"/>
+  <circle cx="300" cy="270" r="240" fill="url(#halo)"/>
+  <!-- Sacred geometry architectural backdrop -->
+  <circle cx="300" cy="285" r="195" stroke="#C8A25E" stroke-opacity="0.22" stroke-width="1"/>
+  <circle cx="300" cy="285" r="145" stroke="#EDE8E0" stroke-opacity="0.12" stroke-width="0.8" stroke-dasharray="4 6"/>
+  <polygon points="300,115 448,372 152,372" stroke="#C8A25E" stroke-opacity="0.22" stroke-width="1"/>
+  <polygon points="300,455 448,198 152,198" stroke="#C8A25E" stroke-opacity="0.16" stroke-width="1"/>
+  <!-- Editorial stylized artist silhouette -->
+  <path d="M125 800C132 630 198 552 300 552C402 552 468 630 475 800Z" fill="#0D0D10" stroke="url(#goldRim)" stroke-width="1.5"/>
+  <ellipse cx="300" cy="360" rx="84" ry="104" fill="#0D0D10" stroke="url(#goldRim)" stroke-width="1.5"/>
+  <path d="M236 330C236 270 272 246 300 246C328 246 364 270 364 330" stroke="#C8A25E" stroke-opacity="0.35" stroke-width="1.2"/>
+  <text x="300" y="718" text-anchor="middle" fill="#C8A25E" fill-opacity="0.7" font-family="Georgia, serif" font-size="14" letter-spacing="6">RISHABH · STUDIO PORTRAIT PLACEHOLDER</text>
+</svg>

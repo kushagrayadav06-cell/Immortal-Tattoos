@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" fill="none">
+  <defs>
+    <radialGradient id="manavBg" cx="50%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#281818"/>
+      <stop offset="55%" stop-color="#141416"/>
+      <stop offset="100%" stop-color="#0A0A0B"/>
+    </radialGradient>
+    <linearGradient id="manavRim" x1="120" y1="80" x2="480" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EDE8E0" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#C8A25E" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#8B1A1A" stop-opacity="0.45"/>
+    </linearGradient>
+    <radialGradient id="manavHalo" cx="50%" cy="32%" r="36%">
+      <stop offset="0%" stop-color="#8B1A1A" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#8B1A1A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#manavBg)"/>
+  <circle cx="300" cy="270" r="240" fill="url(#manavHalo)"/>
+  <circle cx="300" cy="285" r="190" stroke="#C8A25E" stroke-opacity="0.24" stroke-width="1"/>
+  <circle cx="300" cy="285" r="135" stroke="#EDE8E0" stroke-opacity="0.14" stroke-width="0.9"/>
+  <path d="M125 800C132 630 198 552 300 552C402 552 468 630 475 800Z" fill="#0D0D10" stroke="url(#manavRim)" stroke-width="1.5"/>
+  <ellipse cx="300" cy="360" rx="84" ry="104" fill="#0D0D10" stroke="url(#manavRim)" stroke-width="1.5"/>
+  <text x="300" y="718" text-anchor="middle" fill="#C8A25E" fill-opacity="0.78" font-family="Georgia, serif" font-size="14" letter-spacing="5">MANAV · @MANAVDAMIR</text>
+</svg>
